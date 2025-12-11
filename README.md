@@ -42,8 +42,8 @@ Before running this application, make sure you have:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Shivamtawar/Design_your_Tshirt.git
-cd Design_your_Tshirt
+git clone https://github.com/Wealthometer/T-Shirt-Designing.git
+cd T-Shirt-Designing
 ```
 
 ### 2. Firebase Setup
@@ -341,9 +341,9 @@ Contributions are welcome! Please follow these guidelines:
 ## 📞 Support
 
 If you encounter any issues:
-1. Check the [Issues](https://github.com/Shivamtawar/Design_your_Tshirt/issues) section
+1. Check the [Issues](https://github.com/Wealthometer/T-Shirt-Designing/issues) section
 2. Create a new issue with detailed information
-3. Contact: [@Shivamtawar](https://github.com/Shivamtawar)
+3. Contact: [@Shivamtawar](https://github.com/Wealthometer)
 
 ## 🔮 Future Enhancements
 
@@ -367,7 +367,7 @@ If you encounter any issues:
 
 ---
 
-**Made with ❤️ by [Shivam Tawar](https://github.com/Shivamtawar)**
+<!-- **Made with ❤️ by [Shivam Tawar](https://github.com/Shivamtawar)** -->
 
 *Design Your Style, Wear Your Creativity! 🎨*
 
